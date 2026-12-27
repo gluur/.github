@@ -26,7 +26,7 @@ The video stack is open too, wherever that is possible. For the NanoKVM, we wrot
 | Repository | Contents | Public |
 |---|---|---|
 | [`gluur/gluur`](https://github.com/gluur/gluur) | **Start here.** Images for the devices, the program that builds them, and the firmware files | Yes |
-| `gluur/server` | Server and page in the browser, for all devices | Not yet |
+| [`gluur/server`](https://github.com/gluur/server) | Server and page in the browser, for all devices | Yes |
 | [`gluur/alpine`](https://github.com/gluur/alpine) | System for the NanoKVM, based on Alpine Linux | Yes |
 | [`gluur/linux-sg2002`](https://github.com/gluur/linux-sg2002) | Kernel, drivers, and encoder firmware for the NanoKVM | Yes |
 | [`gluur/boot-sg2002`](https://github.com/gluur/boot-sg2002) | Boot loader for the NanoKVM | Yes |
