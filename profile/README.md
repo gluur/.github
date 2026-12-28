@@ -25,12 +25,10 @@ The video stack is open too, wherever that is possible. For the NanoKVM, we wrot
 
 | Repository | Contents | Public |
 |---|---|---|
-| [`gluur/gluur`](https://github.com/gluur/gluur) | **Start here.** Images for the devices, the program that builds them, and the firmware files | Yes |
+| [`gluur/gluur`](https://github.com/gluur/gluur) | **Start here.** Images for the devices, the program that builds them, the firmware files, and the [kernels](https://github.com/gluur/gluur/tree/main/soc) for the JetKVM, PicoKVM and Comet | Yes |
 | [`gluur/server`](https://github.com/gluur/server) | Server and page in the browser, for all devices | Yes |
 | [`gluur/alpine`](https://github.com/gluur/alpine) | System for the NanoKVM, based on Alpine Linux | Yes |
-| [`gluur/linux-sg2002`](https://github.com/gluur/linux-sg2002) | Kernel, drivers, and encoder firmware for the NanoKVM | Yes |
+| [`gluur/linux-sg200x`](https://github.com/gluur/linux-sg200x) | Kernel, drivers, and encoder firmware for the NanoKVM | Yes |
 | [`gluur/boot-sg2002`](https://github.com/gluur/boot-sg2002) | Boot loader for the NanoKVM | Yes |
-| [`gluur/linux-rv1106`](https://github.com/gluur/linux-rv1106) | Kernel and device trees for the JetKVM and PicoKVM | Yes |
 | [`gluur/boot-rv1106`](https://github.com/gluur/boot-rv1106) | Boot loader for the JetKVM and PicoKVM | Yes |
-| [`gluur/linux-rv1126`](https://github.com/gluur/linux-rv1126) | Kernel and device tree for the GL.iNet Comet PoE, in development | Yes |
 | [`gluur/gluur.github.io`](https://github.com/gluur/gluur.github.io) | Documentation | Yes |
