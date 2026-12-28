@@ -13,7 +13,7 @@ Gluur is open source software for a KVM over IP: a small device that you connect
 The video stack is open too, wherever that is possible. For the NanoKVM, we wrote the firmware of the H.264 encoder ourselves.
 
 > [!NOTE]
-> Gluur is in development, and there is no image to download yet. [What works today](https://gluur.github.io/docs/project/status/) has the details.
+> Gluur is in development. You can [download updates](https://github.com/gluur/gluur/releases) for a NanoKVM that already runs Gluur, and a [package](https://github.com/gluur/server/releases) for the Raspberry Pi and PiKVM. For a first installation on a NanoKVM, [build the SD card image](https://github.com/gluur/gluur/blob/main/BUILDING.md) yourself for now. [What works today](https://gluur.github.io/docs/project/status/) has the details.
 
 ## Devices
 
