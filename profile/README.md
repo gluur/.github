@@ -32,4 +32,5 @@ The video stack is open too, wherever that is possible. For the NanoKVM, we wrot
 | [`gluur/boot-sg2002`](https://github.com/gluur/boot-sg2002) | Boot loader for the NanoKVM | Yes |
 | [`gluur/linux-rv1106`](https://github.com/gluur/linux-rv1106) | Kernel and device trees for the JetKVM and PicoKVM | Yes |
 | [`gluur/boot-rv1106`](https://github.com/gluur/boot-rv1106) | Boot loader for the JetKVM and PicoKVM | Yes |
+| [`gluur/linux-rv1126`](https://github.com/gluur/linux-rv1126) | Kernel and device tree for the GL.iNet Comet PoE, in development | Yes |
 | [`gluur/gluur.github.io`](https://github.com/gluur/gluur.github.io) | Documentation | Yes |
