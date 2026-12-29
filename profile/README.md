@@ -19,14 +19,14 @@ The video stack is open too, wherever that is possible. For the NanoKVM, we wrot
 
 | Supported | In development |
 |---|---|
-| [NanoKVM Cube](https://gluur.github.io/docs/hardware/nanokvm-cube/), [Lite](https://gluur.github.io/docs/hardware/nanokvm-lite/), and [PCIe](https://gluur.github.io/docs/hardware/nanokvm-pcie/) | [Raspberry Pi 4](https://gluur.github.io/docs/hardware/raspberry-pi-4/), PiKVM [V3](https://gluur.github.io/docs/hardware/pikvm-v3/), [V4 Mini](https://gluur.github.io/docs/hardware/pikvm-v4-mini/), and [V4 Plus](https://gluur.github.io/docs/hardware/pikvm-v4-plus/), [JetKVM](https://gluur.github.io/docs/hardware/jetkvm/), Luckfox PicoKVM |
+| [NanoKVM Cube](https://gluur.github.io/docs/hardware/nanokvm-cube/), [Lite](https://gluur.github.io/docs/hardware/nanokvm-lite/), and [PCIe](https://gluur.github.io/docs/hardware/nanokvm-pcie/) | [Raspberry Pi 4](https://gluur.github.io/docs/hardware/raspberry-pi-4/), PiKVM [V3](https://gluur.github.io/docs/hardware/pikvm-v3/), [V4 Mini](https://gluur.github.io/docs/hardware/pikvm-v4-mini/), and [V4 Plus](https://gluur.github.io/docs/hardware/pikvm-v4-plus/), [JetKVM](https://gluur.github.io/docs/hardware/jetkvm/), [Luckfox PicoKVM](https://gluur.github.io/docs/hardware/picokvm/) |
 
 ## Repositories
 
-| Repository | Contents | Public |
-|---|---|---|
-| [`gluur/gluur`](https://github.com/gluur/gluur) | **Start here.** Images for the devices, the program that builds them, the firmware files, and the [kernels and boot loaders](https://github.com/gluur/gluur/tree/main/soc) for each chip | Yes |
-| [`gluur/server`](https://github.com/gluur/server) | Server and page in the browser, for all devices | Yes |
-| [`gluur/alpine`](https://github.com/gluur/alpine) | System for the NanoKVM, based on Alpine Linux | Yes |
-| [`gluur/linux-sg200x`](https://github.com/gluur/linux-sg200x) | Linux 5.10 for the NanoKVM, for versions up to 0.1.0-rc.3. Newer kernels are in `gluur/gluur` | Yes, archived |
-| [`gluur/gluur.github.io`](https://github.com/gluur/gluur.github.io) | Documentation | Yes |
+| Repository | Contents |
+|---|---|
+| [`gluur/gluur`](https://github.com/gluur/gluur) | **Start here.** Images for the devices, the program that builds them, the firmware files, and the [kernels and boot loaders](https://github.com/gluur/gluur/tree/main/soc) for each chip |
+| [`gluur/server`](https://github.com/gluur/server) | Server and page in the browser, for all devices |
+| [`gluur/alpine`](https://github.com/gluur/alpine) | System for the NanoKVM, JetKVM, and PicoKVM, based on Alpine Linux |
+| [`gluur/linux-sg200x`](https://github.com/gluur/linux-sg200x) | Linux 5.10 for the NanoKVM, for versions up to 0.1.0-rc.3. Newer kernels are in `gluur/gluur`. Archived |
+| [`gluur/gluur.github.io`](https://github.com/gluur/gluur.github.io) | Documentation |
